@@ -1,0 +1,10 @@
+{
+  "namespace": "com.dat.shared.auth",
+  "type": "record",
+  "name": "RegisterResponse",
+    "fields": [
+      { "name": "userId", "type": "string" },
+      { "name": "username", "type": "string" },
+      { "name": "role", "type": "string" }
+    ]
+}
